@@ -65,8 +65,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
       "lastSolvedAt": "2026-12-16T16:08:13.061Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-16T16:08:20.434Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T16:08:13.061Z"
+  "lastSynced": "2026-12-16T16:08:20.434Z"
 }
