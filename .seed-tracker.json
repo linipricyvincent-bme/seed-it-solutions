@@ -156,8 +156,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
       "lastSolvedAt": "2026-12-18T17:06:29.475Z"
+    },
+    "Q0.35": {
+      "questionId": "Q0.35",
+      "title": "Check Divisibility by 3",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.35-check-divisibility-by-3",
+      "lastSolvedAt": "2026-12-18T17:06:35.465Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T17:06:29.475Z"
+  "lastSynced": "2026-12-18T17:06:35.466Z"
 }
